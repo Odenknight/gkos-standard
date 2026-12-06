@@ -218,7 +218,7 @@ This is an informative relationship, not an endorsement claim. GKOS is not a NIS
 
 Informative crosswalk: [`GKOS-XW-002`](docs/GKOS_ISO42001_NIST_AIRMF_CROSSWALK.md) proposes evidentiary relationships with NIST AI RMF 1.0 against the published v0.81 baseline; ISO/IEC 42001 Annex A mappings remain verification-held. It does not change current specification requirements or profiles, establish alignment, conformance, certification, endorsement, or regulatory compliance, or replace a deployment-specific control-evidence mapping. A bounded action pilot requires its own execution evidence.
 
-See also the [validator independence assessment](docs/crosswalk-assessments/validator-independence/README.md), which maps three AI evaluation runs to GKOS evidence, review and authorization controls.
+Browse the [crosswalk assessments](docs/crosswalk-assessments/README.md) for illustrated comparisons, including [validator independence](docs/crosswalk-assessments/validator-independence/README.md), external control responsibilities and proposed verification exercises.
 
 The R21 external-source and review-disposition registers preserve exact reviewed versions, access dates, limitations, corrections, and superseded claims so changing external frameworks do not silently rewrite the specification.
 
