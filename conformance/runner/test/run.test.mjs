@@ -31,7 +31,7 @@ test("Standard-owned graph evaluation executes GCP3-C01 and GCP3-L01 without cre
   assert.deepEqual(claim.requirements_verified, []);
   assert.deepEqual(claim.profiles_claimed, []);
   assert.deepEqual(claim.tier_claims, []);
-  assert.equal(claim.applicability.mapping_version, "1.1.0-development");
+  assert.equal(claim.applicability.mapping_version, "1.2.0-development");
   assert.equal(claim.fixtures.passed, 8);
   assert.equal(claim.fixtures.unevaluated, 0);
   assert.equal(claim.fixtures.fully_evaluated, 8);

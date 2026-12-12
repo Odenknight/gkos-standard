@@ -1,11 +1,14 @@
 # GKX 2.0 HTML front matter
 
-**GKX-HTML-1 · Proposed optional binding for Layer 2.** The rules below
-apply only to implementations opting into this development proposal.
+**GKX-HTML-1 · Optional normative Layer 2 binding.** The Founder and Initial
+Editor adopted this binding for v0.83 development under
+[R27](../../decisions/R27_GKX_HTML_1_Development_Decision_Record.md).
+Producers and consumers claiming GKX-HTML-1 MUST follow GKOS-HTML-001
+for their operation. Paired renderings also MUST meet GKOS-HTML-002.
 Published v0.82.1 claims remain governed by the
 [claims policy](../../conformance/CLAIMS_POLICY.md).
 
-## Encoding and extraction
+## GKOS-HTML-001 — Encoding and extraction
 
 1. A producer MUST emit a complete UTF-8 HTML document with explicit
    `<head>` and `</head>` tags. A consumer MUST decode UTF-8 strictly and
@@ -34,7 +37,7 @@ Published v0.82.1 claims remain governed by the
    Consumers MUST preserve extension fields. A standalone HTML fragment
    carries no binding claim.
 
-## Representation and authority
+## GKOS-HTML-002 — Paired representations
 
 For a faithful rendering of one revision, producers MUST preserve the UID
 and the entire typed front matter across Markdown and HTML. Compare decoded
@@ -54,6 +57,6 @@ as a distinct projection and observe GKOS-PROFILE-007 for viewer claims.
 
 See the [paired fixture inventory](../../fixtures/development/gkx-html/README.md)
 and [reference extractor](../../conformance/runner/gkx-html.mjs).
-The proposal adds no qualifying profile. Adoption requires an editor decision
-and a versioned fixture and requirement mapping. Withdrawal removes the
-optional binding and its isolated checks without migrating existing records.
+Report the binding identifier, operation, schema and tested revision.
+See the [applicability mapping](../../requirements/PROFILE_APPLICABILITY.md).
+The binding alone establishes no GKOS profile qualification.

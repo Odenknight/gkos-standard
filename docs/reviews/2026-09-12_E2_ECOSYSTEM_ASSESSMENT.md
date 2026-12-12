@@ -37,7 +37,7 @@ also documents bounded missed-event, rename, shutdown and recovery tests.
 Earlier gaps in that packet must be read with the newer release-status record:
 durable no-change audit receipts are now implemented.
 
-The [Kosmos candidate review](https://github.com/Odenknight/Kosmos-Oden/blob/main/docs/REVIEW-0.8.3.md)
+The [Kosmos candidate review](#historical-source-availability)
 reports 342 verification tests for the consolidated September 10 candidate.
 September 12 startup and renderer successors have their own evidence.
 The record preserves a browser timeout and successful targeted retry.
@@ -98,7 +98,7 @@ Source URLs point to the current branches; later edits may change their content.
 | [Engine README](https://github.com/Odenknight/GKOS-Engine/blob/main/README.md) | `81518e7c46640899bb7b99eb56a3a85d62ae611c` |
 | [Engine release status](https://github.com/Odenknight/GKOS-Engine/blob/main/docs/RELEASE-STATUS.md) | `aef86e3f3111ff99700f0a17227112eb88241837` |
 | [Engine lifecycle evidence](https://github.com/Odenknight/GKOS-Engine/blob/main/evidence/2026-09-06-moc-host-lifecycle-qualification.md) | `c64af7938e8f8597f2470101388470fd7eccac80` |
-| [Kosmos candidate review](https://github.com/Odenknight/Kosmos-Oden/blob/main/docs/REVIEW-0.8.3.md) | `38e0af722097faa84e52fdbbfda21eb9c01e5fc5` |
+| Kosmos candidate review, `Odenknight/Kosmos-Oden:docs/REVIEW-0.8.3.md` | `38e0af722097faa84e52fdbbfda21eb9c01e5fc5` |
 | [Lite README](https://github.com/Odenknight/GKOS-Engine-Lite/blob/main/README.md) | `965806223aa169b15746c21b6844c1b58dc98bee` |
 | [Starter catalog](../../fixtures/fixtures.manifest.json) | `a29e1afe7e0b0493bdf3e0beda57a8027ad1df7f` |
 | [MCP binding](../ecosystem/bindings/GKOS-MCP-BINDING-0.1-draft.md) | `b3e6bb9aa9af3cca195f953e031dd3cf44cb70de` |
@@ -108,3 +108,9 @@ Source URLs point to the current branches; later edits may change their content.
 
 This assessment establishes no release, profile qualification, production
 authority or independently verified implementation claim.
+
+## Historical source availability
+
+On 2026-12-12 the recorded Kosmos review path on main returned HTTP 404.
+The table preserves the original repository, path and revision. The figures
+above reflect the September assessment and could not be reverified at that path.

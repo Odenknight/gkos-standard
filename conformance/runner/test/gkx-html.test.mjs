@@ -76,3 +76,14 @@ for (const [name, source, error] of [
 test("GKX HTML rejects malformed UTF-8", () => {
   assert.throws(() => extractGkxHtml(Buffer.concat([fixture("legacy.html"), Buffer.of(255)])), TypeError);
 });
+
+test("R27 applies only to the optional GKX-HTML-1 binding", () => {
+  const url = new URL("../../../requirements/PROFILE_APPLICABILITY.json", import.meta.url);
+  const mapping = JSON.parse(readFileSync(url, "utf8"));
+  for (const id of ["GKOS-HTML-001", "GKOS-HTML-002"]) {
+    assert.deepStrictEqual(mapping.requirements[id].profiles, ["GKX-HTML-1"]);
+  }
+  for (const profile of Object.values(mapping.profiles)) {
+    assert.equal(profile.inherits.includes("GKX-HTML-1"), false);
+  }
+});

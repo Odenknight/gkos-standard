@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Proposed optional [GKX 2.0 HTML binding](standard/annexes/GKX_HTML_Binding.md) with a reference extractor and paired development fixtures.
+- R27 adopted the optional [GKX 2.0 HTML binding](standard/annexes/GKX_HTML_Binding.md) with a reference extractor and paired development fixtures.
 - CI: run checksum-pinned Lychee from an absolute path in one step, preserving link-check coverage on R720 runners that reset PATH between steps.
 
 - Informative naming pass (no normative, schema, fixture or release-record change): "GKOS Engine" becomes "GKOS-Engine" in `TECHNICAL_README.md` and two documents under `docs/implementation/`, and bare "Engine-Lite" becomes "GKOS-Engine-Lite" in `conformance/README.md`. Historical records, dated governance records and the lineage explanations of OKF+ and pre-standard wording are unchanged.
