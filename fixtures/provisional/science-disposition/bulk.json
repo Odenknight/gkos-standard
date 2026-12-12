@@ -1,0 +1,44 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000001",
+  "id": "019ebafe-5000-7000-8000-000000000001",
+  "type": "experiment_assessment",
+  "title": "s2-02 / bulk",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "illustration-s2-02",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "ldd:s2-02",
+  "outcome": "success",
+  "scope": "Archived screened matrix, same geometry, mean and duration",
+  "uncertainty": "Controls finish moving. No source power was measured.",
+  "claim": "All eligible pulses exceed their matched control.",
+  "evidence_ids": [
+    "ldd:s2-02/report"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "ldd:bulk",
+      "proposition": "At least one eligible pulse beats the matched moving control on bulk demand.",
+      "phase": "interpretation",
+      "execution": "succeeded",
+      "validity": "usable",
+      "finding": "contradicts",
+      "reason": "counterevidence",
+      "attribution": "observed",
+      "mechanism": "unresolved",
+      "discovery": "retrospective",
+      "next_step": "preserve",
+      "claim_limit": "Controls finish moving. No source power was measured.",
+      "authority": "none"
+    }
+  }
+}

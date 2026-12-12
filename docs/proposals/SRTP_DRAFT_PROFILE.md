@@ -36,3 +36,7 @@ Promotion requires governance allocation of permanent requirement identifiers,
 resolution of provisional L1/L6/L7 and authority dependencies, complete
 fixtures, reference plus independent implementations, and scientific-reviewer
 workshop evidence.
+
+## Related experiment
+
+The [scientific disposition proposal](SRTP_SCIENTIFIC_DISPOSITIONS_DRAFT.md) tests claim-specific interpretations of the same execution. Its fixtures and optional checks are separate from the existing trace evaluation and confer no conformance status.
