@@ -22,6 +22,11 @@ prospective. No profile qualifies; no certification, accreditation or consensus
 standing is claimed. Historical titles, identifiers and packages are preserved.
 See the [v0.82.1 package](../releases/2026-09-24-v0.82.1/README.md).
 
+**Accepted development amendment.** Under [R27](../decisions/R27_GKX_HTML_1_Development_Decision_Record.md),
+[GKX-HTML-1](annexes/GKX_HTML_Binding.md) governs optional HTML front matter
+on the v0.83 development line. Its two requirements apply when claiming
+the corresponding operations. The exchange version remains GKX 2.0.
+
 R17 adds captured-time authority validity intervals; R18 consolidates GCP-4/5
 review and protected-disclosure contracts; R19 prospectively adopts the eighth
 documentation-intent invariant. R20 controlled v0.81 publication. R24 controlled

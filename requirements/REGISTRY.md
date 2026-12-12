@@ -78,8 +78,12 @@ This registry is authoritative for allocated GKOS requirement identifiers. It is
 
 ## Accepted unpublished allocations
 
-None. Every accepted allocation was published in the signed GKOS-2026-09-03
-v0.81 release.
+[R27](../decisions/R27_GKX_HTML_1_Development_Decision_Record.md) · accepted 2026-12-12 for the v0.83 development line.
+
+| ID | Original requirement text | Status | Source | Replacement mapping |
+| --- | --- | --- | --- | --- |
+| `GKOS-HTML-001` | A GKX-HTML-1 producer or consumer MUST follow the binding’s document, data block, JSON and GKX 2.0 validation rules for its operation. Consumers MUST reject failed extraction. | Accepted unpublished | R27 | None |
+| `GKOS-HTML-002` | A producer claiming paired Markdown and GKX-HTML-1 renderings of one revision MUST preserve the UID and complete typed metadata or decline the paired claim. | Accepted unpublished | R27 | None |
 
 ## Append-only status and replacement ledger
 
@@ -96,6 +100,7 @@ v0.81 release.
 | 2026-09-03 | `GKOS-AUTHUSE-007`, `GKOS-REVIEW-001..004`, `GKOS-DISCLOSURE-001` | Six accepted allocations consolidated into the active v0.81 edition without changing original requirement text; publication remains governed by the final R20 approval and signed release. | Owner finalization authorization; R17, R18, R20 | Original allocation identities preserved |
 | 2026-09-03 | `GKOS-AUTHUSE-007`, `GKOS-REVIEW-001..004`, `GKOS-DISCLOSURE-001` | Release status advanced to published in the signed GKOS-2026-09-03 v0.81 release (tag `v0.81`, commit `8f2a158c`). Status cells updated 2026-09-22 without changing requirement text. | R20 owner publication approval; [publication record](../docs/releases/GKOS_2026-09-03_v0.81_PUBLICATION_RECORD.md) | None |
 | 2026-10-18 | `GKOS-IDENTITY-001` | Interpretation recorded. "GKX 2.3 note" in the original text denotes a note in the current GKX machine namespace, GKX 2.0 under R14. "Newly authored" means a note whose identity the assessed implementation assigns during the assessed operation; it is tested by authoring-operation fixtures, not by inspecting a stored record. Original text unchanged. | R26-A17 | None |
+| 2026-12-12 | `GKOS-HTML-001`, `GKOS-HTML-002` | Optional GKX-HTML-1 binding adopted for development. | R27 | None |
 
 ## Profile applicability for R15 allocations
 
