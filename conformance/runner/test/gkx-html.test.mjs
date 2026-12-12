@@ -8,11 +8,38 @@ function fixture(name) {
   return readFileSync(new URL("../../../fixtures/development/gkx-html/" + name, import.meta.url));
 }
 
+function readMarkdown(markdown) {
+  const header = /^---\n([\s\S]*?)\n---\n/.exec(markdown.replaceAll("\r\n", "\n"))[1];
+  return YAML.parse(header);
+}
+
+function asHtml(record) {
+  const data = JSON.stringify(record).replaceAll("<", "\\u003c");
+  return Buffer.from('<!doctype html><html><head><title>Fixture</title>' +
+    '<script id="gkx-frontmatter" type="application/json">' + data +
+    '</script></head><body></body></html>');
+}
+
+function asMarkdown(record) {
+  return "---\n" + YAML.stringify(record) + "---\n\nFixture body\n";
+}
+
 for (const name of ["inspection", "legacy"]) {
   test("GKX HTML metadata matches Markdown for " + name, () => {
-    const markdown = fixture(name + ".md").toString("utf8").replaceAll("\r\n", "\n");
-    const header = /^---\n([\s\S]*?)\n---\n/.exec(markdown)[1];
-    assert.deepStrictEqual(extractGkxHtml(fixture(name + ".html")), YAML.parse(header));
+    const expected = readMarkdown(fixture(name + ".md").toString("utf8"));
+    assert.deepStrictEqual(extractGkxHtml(fixture(name + ".html")), expected);
+  });
+
+  test("Markdown to HTML to Markdown metadata for " + name, () => {
+    const original = readMarkdown(fixture(name + ".md").toString("utf8"));
+    const extracted = extractGkxHtml(asHtml(original));
+    assert.deepStrictEqual(readMarkdown(asMarkdown(extracted)), original);
+  });
+
+  test("HTML to Markdown to HTML metadata for " + name, () => {
+    const original = extractGkxHtml(fixture(name + ".html"));
+    const extracted = readMarkdown(asMarkdown(original));
+    assert.deepStrictEqual(extractGkxHtml(asHtml(extracted)), original);
   });
 }
 
