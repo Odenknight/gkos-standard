@@ -1,0 +1,46 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000009",
+  "id": "019ebafe-5000-7000-8000-000000000009",
+  "type": "experiment_assessment",
+  "title": "Synthetic diagnostic / unexpected mechanism",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "demo-plateau",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "demo:plateau",
+  "outcome": "success",
+  "scope": "Manufactured response at the tested amplitudes",
+  "uncertainty": "Illustrative reviewed control only.",
+  "claim": "The flat output matched the prediction, but tracking showed that the input was clipped.",
+  "evidence_ids": [
+    "demo:plateau/output",
+    "demo:plateau/clipping-control"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "demo:plateau-shape",
+      "proposition": "Output levels off above the selected amplitude.",
+      "phase": "interpretation",
+      "execution": "succeeded",
+      "validity": "usable",
+      "finding": "supports",
+      "reason": "observed",
+      "attribution": "independently_reviewed",
+      "mechanism": "alternative",
+      "discovery": "exploratory",
+      "next_step": "investigate",
+      "claim_limit": "The plateau does not establish physical saturation.",
+      "authority": "none",
+      "mechanism_evidence_id": "demo:plateau/clipping-control"
+    }
+  }
+}
