@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Odenknight/gkos-standard/schemas/provisional/science/disposition.draft.schema.json",
+  "title": "Optional disposition view of a GKX note plus SRTP result (draft only)",
+  "allOf": [
+    {
+      "$ref": "../../gkx-frontmatter-2.0.schema.json"
+    },
+    {
+      "$ref": "result.draft.schema.json"
+    },
+    {
+      "type": "object",
+      "required": [
+        "extensions",
+        "evidence_ids",
+        "authorship_origin",
+        "epistemic_state",
+        "type"
+      ],
+      "properties": {
+        "extensions": {
+          "type": "object",
+          "required": [
+            "science_disposition"
+          ],
+          "properties": {
+            "science_disposition": {
+              "type": "object",
+              "required": [
+                "profile",
+                "hypothesis_id",
+                "proposition",
+                "phase",
+                "execution",
+                "validity",
+                "finding",
+                "reason",
+                "attribution",
+                "mechanism",
+                "discovery",
+                "next_step",
+                "claim_limit",
+                "authority"
+              ],
+              "properties": {
+                "profile": {
+                  "const": "srtp:disposition-draft-01"
+                },
+                "hypothesis_id": {
+                  "$ref": "../../gkx-common.defs.json#/$defs/relationshipTarget"
+                },
+                "proposition": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "phase": {
+                  "enum": [
+                    "preflight",
+                    "initialization",
+                    "execution",
+                    "scoring",
+                    "interpretation"
+                  ]
+                },
+                "execution": {
+                  "enum": [
+                    "blocked",
+                    "failed",
+                    "partial",
+                    "interrupted",
+                    "succeeded"
+                  ]
+                },
+                "validity": {
+                  "enum": [
+                    "usable",
+                    "limited",
+                    "invalid",
+                    "unchecked"
+                  ]
+                },
+                "finding": {
+                  "enum": [
+                    "supports",
+                    "contradicts",
+                    "inconclusive",
+                    "undetected",
+                    "unevaluable"
+                  ]
+                },
+                "reason": {
+                  "enum": [
+                    "resources",
+                    "initialization",
+                    "missing_protocol",
+                    "numerical_instability",
+                    "precision",
+                    "invalid_control",
+                    "missing_premise",
+                    "observable_mismatch",
+                    "counterevidence",
+                    "observed",
+                    "unknown"
+                  ]
+                },
+                "attribution": {
+                  "enum": [
+                    "observed",
+                    "suspected",
+                    "independently_reviewed",
+                    "unknown"
+                  ]
+                },
+                "mechanism": {
+                  "enum": [
+                    "unresolved",
+                    "expected",
+                    "alternative"
+                  ]
+                },
+                "discovery": {
+                  "enum": [
+                    "planned",
+                    "retrospective",
+                    "exploratory"
+                  ]
+                },
+                "next_step": {
+                  "enum": [
+                    "repair",
+                    "review",
+                    "replicate",
+                    "redesign",
+                    "preserve",
+                    "investigate"
+                  ]
+                },
+                "claim_limit": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "authority": {
+                  "const": "none"
+                },
+                "sensitivity_evidence_id": {
+                  "$ref": "../../gkx-common.defs.json#/$defs/relationshipTarget"
+                },
+                "mechanism_evidence_id": {
+                  "$ref": "../../gkx-common.defs.json#/$defs/relationshipTarget"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "../../gkx-common.defs.json#/$defs/relationshipTarget"
+          }
+        },
+        "authorship_origin": {
+          "const": "proposed"
+        },
+        "epistemic_state": {
+          "const": "reported"
+        },
+        "type": {
+          "const": "experiment_assessment"
+        }
+      },
+      "additionalProperties": true
+    }
+  ]
+}
