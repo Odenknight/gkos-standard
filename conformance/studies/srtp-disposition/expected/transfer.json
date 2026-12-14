@@ -1,0 +1,274 @@
+[
+  {
+    "reader": "copy",
+    "arm": "A",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "copy",
+    "arm": "B",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "copy",
+    "arm": "C",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "copy",
+    "arm": "D",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 26,
+      "denominator": 26,
+      "rate": 1.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "revision",
+    "arm": "A",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 0,
+      "denominator": 26,
+      "rate": 0.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "revision",
+    "arm": "B",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 0,
+      "denominator": 26,
+      "rate": 0.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "revision",
+    "arm": "C",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 0,
+      "denominator": 26,
+      "rate": 0.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "reader": "revision",
+    "arm": "D",
+    "missing": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "inappropriate_reuse": {
+      "numerator": 0,
+      "denominator": 26,
+      "rate": 0.0
+    },
+    "lost_admissible": {
+      "numerator": 0,
+      "denominator": 10,
+      "rate": 0.0
+    },
+    "transfer_correct": {
+      "numerator": 36,
+      "denominator": 36,
+      "rate": 1.0
+    },
+    "documented": {
+      "numerator": 0,
+      "denominator": 36,
+      "rate": 0.0
+    },
+    "total_s": {
+      "n": 0,
+      "sum": null,
+      "median": null
+    }
+  }
+]
