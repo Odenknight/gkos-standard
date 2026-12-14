@@ -1,0 +1,8 @@
+/output/
+/.venv/
+/__pycache__/
+/.ruff_cache/
+/replay/
+/scores-*/
+/returns/
+/tmp*/

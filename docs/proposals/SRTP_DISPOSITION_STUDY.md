@@ -2,6 +2,10 @@
 
 **Proposed comparative study.** No superiority or conformance claim. See the [implementation priorities](SRTP_DISPOSITION_STRENGTHENING.md) and [worked cases](../../fixtures/provisional/science-disposition/README.md).
 
+## Runnable development pilot
+
+The [four-arm test and runbook](../../conformance/studies/srtp-disposition/README.md) implements the synthetic comparison, including the external graph reader. The [pilot report](../../conformance/studies/srtp-disposition/SRTP-Pilot-Report.md) records engineering results. No held-out reviewer study has been conducted.
+
 ## Research question
 
 Does the extension reduce unsupported reuse without suppressing valid negative findings or increasing total reviewer effort beyond an agreed budget? A useful answer could favor decision rules shared across formats. The syntax alone deserves no credit for a rule.

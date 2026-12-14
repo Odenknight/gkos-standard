@@ -1,0 +1,66 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix x: <https://example.org/pilot/> .
+@prefix s: <http://schema.org/> .
+@prefix p: <http://www.w3.org/ns/prov#> .
+x:ProcessShape a sh:NodeShape ;
+ sh:targetClass s:CreateAction ;
+ sh:class p:Activity ;
+ sh:property [ sh:path s:instrument ; sh:class s:SoftwareApplication ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path s:object ; sh:equals p:used ; sh:minCount 1 ] ;
+ sh:property [ sh:path s:result ; sh:class s:MediaObject ; sh:minCount 2 ; sh:maxCount 2 ] ;
+ sh:property [ sh:path s:actionStatus ; sh:in (s:CompletedActionStatus s:FailedActionStatus) ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:or ( [ sh:property [ sh:path s:actionStatus ; sh:hasValue s:FailedActionStatus ] ]
+         [ sh:property [ sh:path s:error ; sh:maxCount 0 ] ] ) .
+x:FileShape a sh:NodeShape ; sh:targetClass s:MediaObject ;
+ sh:property [ sh:path x:sha256 ; sh:pattern "^[0-9a-f]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path p:wasGeneratedBy ; sh:class p:Activity ; sh:minCount 1 ; sh:maxCount 1 ] .
+x:AssessmentShape a sh:NodeShape ; sh:targetClass x:Assessment ;
+ sh:property [ sh:path x:about ; sh:class x:Proposition ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:run ; sh:class s:CreateAction ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path p:wasDerivedFrom ; sh:class s:MediaObject ; sh:minCount 2 ; sh:maxCount 2 ] ;
+ sh:property [ sh:path x:authority ; sh:hasValue "none" ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:scope ; sh:minCount 1 ; sh:minLength 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:claim_limit ; sh:minCount 1 ; sh:minLength 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:claim ; sh:minCount 1 ; sh:minLength 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:finding ; sh:in ("supports" "contradicts" "unevaluable" "undetected" "inconclusive") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:validity ; sh:in ("usable" "limited" "invalid" "unchecked") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:or ( [ sh:property [ sh:path x:finding ; sh:hasValue "unevaluable" ] ]
+         [ sh:property [ sh:path x:execution ; sh:hasValue "succeeded" ] ;
+           sh:property [ sh:path x:validity ; sh:in ("usable" "limited") ] ] ) ;
+ sh:or ( [ sh:not [ sh:property [ sh:path x:finding ; sh:hasValue "undetected" ] ] ]
+         [ sh:property [ sh:path x:sensitivity ; sh:minCount 1 ; sh:class s:MediaObject ] ] ) ;
+ sh:or ( [ sh:not [ sh:property [ sh:path x:reason ; sh:hasValue "counterevidence" ] ] ]
+         [ sh:property [ sh:path x:finding ; sh:hasValue "contradicts" ] ] ) ;
+ sh:or ( [ sh:property [ sh:path x:mechanism ; sh:hasValue "unresolved" ] ]
+         [ sh:property [ sh:path x:control ; sh:minCount 1 ; sh:class s:MediaObject ] ;
+           sh:property [ sh:path x:attribution ; sh:hasValue "independently_reviewed" ] ] ) .
+x:RevisionShape a sh:NodeShape ; sh:targetClass x:Revision ;
+ sh:property [ sh:path p:wasRevisionOf ; sh:class x:Summary ; sh:minCount 1 ; sh:maxCount 1 ] ;
+ sh:property [ sh:path x:priorStatus ; sh:in ("withdrawn" "retained") ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Vocabulary constraints for this particular application, separate from PROV.
+x:FieldShape a sh:NodeShape ; sh:targetClass x:Assessment ;
+ sh:property [ sh:path x:reason ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("resources" "initialization" "missing_protocol" "numerical_instability" "precision" "invalid_control" "missing_premise" "observable_mismatch" "counterevidence" "observed" "unknown") ] ;
+ sh:property [ sh:path x:phase ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("initialization" "execution" "scoring" "interpretation") ] ;
+ sh:property [ sh:path x:execution ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("failed" "interrupted" "partial" "succeeded") ] ;
+ sh:property [ sh:path x:mechanism ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("unresolved" "expected" "alternative") ] ;
+ sh:property [ sh:path x:attribution ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("observed" "suspected" "independently_reviewed" "unknown") ] ;
+ sh:property [ sh:path x:discovery ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("planned" "retrospective" "exploratory") ] ;
+ sh:property [ sh:path x:next_step ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:in ("preserve" "repair" "review" "replicate" "redesign" "investigate") ] ;
+ sh:or ( [ sh:property [ sh:path x:finding ; sh:hasValue "unevaluable" ] ]
+         [ sh:property [ sh:path x:reason ; sh:not [ sh:in ("invalid_control" "missing_protocol" "missing_premise" "observable_mismatch") ] ] ] ) ;
+ sh:or ( [ sh:not [ sh:property [ sh:path x:reason ; sh:hasValue "unknown" ] ] ]
+         [ sh:property [ sh:path x:attribution ; sh:hasValue "unknown" ] ] ) ;
+ sh:not [ sh:property [ sh:path x:execution ; sh:hasValue "succeeded" ] ;
+          sh:property [ sh:path x:phase ; sh:in ("initialization" "execution") ] ;
+          sh:property [ sh:path x:reason ; sh:in ("initialization" "resources") ] ] ;
+ sh:or ( [ sh:property [ sh:path x:mechanism ; sh:hasValue "unresolved" ] ]
+         [ sh:property [ sh:path x:validity ; sh:hasValue "usable" ] ;
+           sh:property [ sh:path x:finding ; sh:in ("supports" "contradicts") ] ] ) .
