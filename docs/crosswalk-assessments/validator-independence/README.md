@@ -1,6 +1,6 @@
 # Who validates the validator?
 
-**Informative crosswalk · 6 December 2026 · GKOS v0.82.1**
+Informative crosswalk · 6 December 2026 · GKOS v0.82.1
 
 A passing result answers a narrow question. A particular validator accepted a particular submission under particular conditions. Before anyone relies on that result, a reviewer needs to know who controlled those conditions, what the test actually measured and who may authorize the proposed action.
 
