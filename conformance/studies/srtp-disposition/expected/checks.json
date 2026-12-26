@@ -1,0 +1,118 @@
+{
+  "cases": 18,
+  "campaign_groups": 15,
+  "matched_snapshots": 90,
+  "packets": 360,
+  "books": 80,
+  "assignments": 720,
+  "matched_file_copies": 864,
+  "srtp": {
+    "complete": 144,
+    "partial": 36,
+    "extended": 72,
+    "tamper_rejections": 180
+  },
+  "jsonld_shacl": 90,
+  "rdf_nt_roundtrips": 18,
+  "matched_triage": 72,
+  "mapped_mutations_rejected": [
+    [
+      "power",
+      {
+        "finding": "supports"
+      }
+    ],
+    [
+      "curvature",
+      {
+        "validity": "usable",
+        "finding": "supports"
+      }
+    ],
+    [
+      "bulk",
+      {
+        "execution": "failed"
+      }
+    ],
+    [
+      "bulk",
+      {
+        "authority": "launch"
+      }
+    ],
+    [
+      "bulk",
+      {
+        "evidence": []
+      }
+    ],
+    [
+      "peak",
+      {
+        "mechanism": "alternative",
+        "attribution": "suspected"
+      }
+    ],
+    [
+      "peak",
+      {
+        "finding": "undetected"
+      }
+    ],
+    [
+      "calibration",
+      {
+        "finding": "supports"
+      }
+    ],
+    [
+      "peak",
+      {
+        "execution": "blocked",
+        "finding": "unevaluable"
+      }
+    ],
+    [
+      "peak",
+      {
+        "reason": "resources",
+        "phase": "execution"
+      }
+    ],
+    [
+      "peak",
+      {
+        "reason": "unregistered"
+      }
+    ],
+    [
+      "alternative",
+      {
+        "evidence": [
+          {
+            "@id": "E1.txt"
+          }
+        ]
+      }
+    ],
+    [
+      "unknown",
+      {
+        "attribution": "observed"
+      }
+    ]
+  ],
+  "SHACL_rejections": [
+    "x:authority",
+    "x:finding",
+    "x:finding",
+    "x:control",
+    "x:sensitivity",
+    "prov:wasRevisionOf",
+    "x:sha256",
+    "instrument"
+  ],
+  "false_prose_passed_structure_as_expected": true,
+  "upstream_focused_pass": 31
+}

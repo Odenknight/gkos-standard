@@ -1,0 +1,44 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000002",
+  "id": "019ebafe-5000-7000-8000-000000000002",
+  "type": "experiment_assessment",
+  "title": "s2-02 / power",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "illustration-s2-02",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "ldd:s2-02",
+  "outcome": "inconclusive",
+  "scope": "Same records, physical power question",
+  "uncertainty": "A source and work budget are absent.",
+  "claim": "Generator power was not measured.",
+  "evidence_ids": [
+    "ldd:s2-02/report"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "ldd:power",
+      "proposition": "Pulsing saves generator power.",
+      "phase": "interpretation",
+      "execution": "succeeded",
+      "validity": "unchecked",
+      "finding": "unevaluable",
+      "reason": "missing_premise",
+      "attribution": "observed",
+      "mechanism": "unresolved",
+      "discovery": "retrospective",
+      "next_step": "redesign",
+      "claim_limit": "A source and work budget are absent.",
+      "authority": "none"
+    }
+  }
+}

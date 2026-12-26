@@ -2,7 +2,15 @@
 
 **Status:** Normative companion mapping for GKOS, a developmental specification (public working draft). Published 2026-09-03 with GKOS v0.81 through the R20 signed release; carried unchanged into the v0.82 informative edition and the current edition, GKOS-2026-09-24 v0.82.1
 
-**Authority:** R15 through R18
+**Authority:** R15 through R18 for the published baseline. R27 adds the following
+unpublished binding scope in mirror 1.2.0-development.
+
+| Binding | Requirement | Applies to |
+| --- | --- | --- |
+| GKX-HTML-1 | GKOS-HTML-001 | Producers and consumers claiming the binding for their operation |
+| GKX-HTML-1 | GKOS-HTML-002 | Producers claiming paired Markdown and HTML renderings of the same revision |
+
+These conditions add no cumulative tier obligations.
 
 **Qualification boundary:** This mapping does not declare a GCP profile
 complete. The active fixture catalog remains the qualification authority and

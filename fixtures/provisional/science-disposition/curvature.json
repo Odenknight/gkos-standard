@@ -1,0 +1,44 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000003",
+  "id": "019ebafe-5000-7000-8000-000000000003",
+  "type": "experiment_assessment",
+  "title": "s2-03 / curvature",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "illustration-s2-03",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "ldd:s2-03",
+  "outcome": "inconclusive",
+  "scope": "Original shell diagnostic only",
+  "uncertainty": "Evaluate the time-dependent tensor separately.",
+  "claim": "The archived control froze amplitude.",
+  "evidence_ids": [
+    "ldd:s2-03/report"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "ldd:curvature",
+      "proposition": "Dynamic curvature is independent of switching time.",
+      "phase": "interpretation",
+      "execution": "succeeded",
+      "validity": "invalid",
+      "finding": "unevaluable",
+      "reason": "observable_mismatch",
+      "attribution": "observed",
+      "mechanism": "unresolved",
+      "discovery": "retrospective",
+      "next_step": "repair",
+      "claim_limit": "Evaluate the time-dependent tensor separately.",
+      "authority": "none"
+    }
+  }
+}

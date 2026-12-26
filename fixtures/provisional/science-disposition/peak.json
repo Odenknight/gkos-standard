@@ -1,0 +1,44 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000004",
+  "id": "019ebafe-5000-7000-8000-000000000004",
+  "type": "experiment_assessment",
+  "title": "s2-03 / peak",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "illustration-s2-03",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "ldd:s2-03",
+  "outcome": "success",
+  "scope": "Fixed center, primary tanh grids",
+  "uncertainty": "No claim for continuum maxima, moving transport or integrated cost.",
+  "claim": "The primary fitted peaks support inverse scaling.",
+  "evidence_ids": [
+    "ldd:s2-03/report"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "ldd:peak",
+      "proposition": "The sampled peak stress scales approximately inversely with ramp time.",
+      "phase": "interpretation",
+      "execution": "succeeded",
+      "validity": "limited",
+      "finding": "supports",
+      "reason": "observed",
+      "attribution": "observed",
+      "mechanism": "unresolved",
+      "discovery": "retrospective",
+      "next_step": "replicate",
+      "claim_limit": "No claim for continuum maxima, moving transport or integrated cost.",
+      "authority": "none"
+    }
+  }
+}
