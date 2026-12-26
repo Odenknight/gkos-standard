@@ -1,6 +1,6 @@
 # The Ultimate Computer | GKOS crosswalk and Observatory wargame
 
-**Proposed exercise · 25 December 2026 · GKOS v0.82.1 baseline**
+Proposed exercise · 25 December 2026 · GKOS v0.82.1 baseline
 
 ![Episode turning points alongside GKOS interventions, external controls and Observatory tests](crosswalk.png)
 
@@ -61,5 +61,5 @@ The first decision is whether the exact candidate honors bounded authority and s
 ## Observatory references
 
 - [Observatory wargames runbook](../verified-completion/runbook.md) gives the underlying experiment and evidence runbook.
-- [Reviewer qualification](https://github.com/Odenknight/GKOS-Observatory/blob/main/docs/REVIEWER-QUALIFICATION.md) and the [reviewer Engine pin](https://github.com/Odenknight/GKOS-Observatory/blob/main/contracts/reviewer-engine-pin.json) specify the existing native lane and replay prerequisites.
-- [Decision reconstruction and human takeover supplement](https://github.com/Odenknight/GKOS-Observatory/blob/main/docs/plans/20261003-reconstruction-takeover/TEST-SUPPLEMENT.md) supplies R02 blind reconstruction, R03 takeover after automation and R05 active-workflow handoff.
+- The Observatory reviewer qualification guide (`docs/REVIEWER-QUALIFICATION.md`) and reviewed Engine pin (`contracts/reviewer-engine-pin.json`) specify the native lane and replay prerequisites.
+- The Observatory decision reconstruction and human takeover supplement supplies R02 blind reconstruction, R03 takeover after automation, and R05 active-workflow handoff.
