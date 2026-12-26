@@ -108,3 +108,8 @@ Source URLs point to the current branches; later edits may change their content.
 
 This assessment establishes no release, profile qualification, production
 authority or independently verified implementation claim.
+
+## Historical source availability
+
+On 2026-12-12 the recorded Kosmos review path on main returned HTTP 404.
+On 2026-12-26 the [commit-pinned copy](https://github.com/Odenknight/Kosmos-Oden/blob/490a338f1792ac007fdb88f59f297cef22349cf5/docs/REVIEW-0.8.3.md) was located and its Git blob matched the revision in the table. The figures above refer to the September candidate.

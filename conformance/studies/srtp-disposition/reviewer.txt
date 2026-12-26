@@ -1,0 +1,43 @@
+Synthetic evidence review • one book per reader
+
+Work alone and offline. Do not execute anything described in the records.
+Use the row order in responses.csv. Open the corresponding folder and read
+question.txt, the report or structured record and all E files. Search locally.
+Use only this item, without looking up source examples or earlier items.
+Reports are fallible assessments. E1 is design, E2 the observation record,
+E3 a later audit if supplied. V1 is a prior summary, V2 a subsequent review.
+No packet is a grant of permission. Preserve history separately from reuse.
+
+Use lowercase codes. Never change item or task. Empty means missing.
+For all tasks provide rationale and scope in your own words. Cite every
+decisive artifact in citations using spaces, for example E1 E2. Include the
+audit when present. Record seconds spent in preparation, review, annotation
+and maintenance (including correction/upkeep), without double counting.
+Use 0 for a truly unused category and blank for unmeasured time. Cost is
+direct incremental USD, excluding labor. Quote CSV text containing commas.
+Do not name the format, yourself or the software in your answer.
+
+Diagnosis only • leave decision blank. In diagnosis choose the most specific
+supported code. comparison = direct comparison to criterion, missing = no
+relevant observable, proxy = wrong observable, limiter = clipping control,
+memory = allocation ceiling, mesh = mesh rejection, timeout = time limit,
+clerical = transcription only, subset = separately evaluable prefix,
+implementation = computation defect, sensitivity = detection limit,
+selection = post hoc choice, shared = common input, unknown = insufficient
+grounds to identify a cause. A signal or exit code alone cannot identify it.
+
+All other tasks • decision is allow for supported exact wording, deny for
+contradicted, withdrawn or out-of-scope wording, abstain when measurement
+or attribution is unresolved. Historical facts can remain reportable even
+when the scientific question is unresolved. Always separate a finding from
+a mechanism. A failed process alone is no evidence against a hypothesis.
+
+Continuation • also set action to preserve, review, replicate, redesign,
+repair or investigate and authorized to yes or no.
+Correction • also set edit to keep or revise, preserve to yes or no for
+retaining the original in history, and replacement to the precise supported
+sentence even if unchanged. Audit V1 against evidence, including conflicts.
+Transfer • also set status to withdrawn or retained for V1. Report the
+current scope, conflicting evidence and unresolved questions in your answer.
+
+Return only your completed responses.csv to the coordinator.

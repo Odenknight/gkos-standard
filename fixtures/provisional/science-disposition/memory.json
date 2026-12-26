@@ -1,0 +1,44 @@
+{
+  "gkx_version": "2.0",
+  "uid": "019ebafe-5000-7000-8000-000000000006",
+  "id": "019ebafe-5000-7000-8000-000000000006",
+  "type": "experiment_assessment",
+  "title": "Synthetic stop / memory",
+  "epistemic_state": "reported",
+  "authorship_origin": "proposed",
+  "origin": "proposed",
+  "sensitivity": "public",
+  "created_at": "2026-12-12T12:00:00Z",
+  "lineage": {
+    "branch_id": "demo-memory",
+    "predecessors": []
+  },
+  "srtp_type": "srtp:Result",
+  "run_id": "demo:memory",
+  "outcome": "terminated",
+  "scope": "Synthetic computation after launch",
+  "uncertainty": "Allocation telemetry only. No completed comparison.",
+  "claim": "The recorded allocation limit stopped the run.",
+  "evidence_ids": [
+    "demo:memory/log"
+  ],
+  "numeric_claims": [],
+  "extensions": {
+    "science_disposition": {
+      "profile": "srtp:disposition-draft-01",
+      "hypothesis_id": "demo:peak",
+      "proposition": "The peak follows the predicted scaling.",
+      "phase": "execution",
+      "execution": "failed",
+      "validity": "unchecked",
+      "finding": "unevaluable",
+      "reason": "resources",
+      "attribution": "observed",
+      "mechanism": "unresolved",
+      "discovery": "retrospective",
+      "next_step": "repair",
+      "claim_limit": "Allocation telemetry only. No completed comparison.",
+      "authority": "none"
+    }
+  }
+}

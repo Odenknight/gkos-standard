@@ -26,6 +26,11 @@ These clarify existing decisions without allocating an R-number.
 
 ## Accepted decisions
 
+### R27 — GKX-HTML-1
+
+- **Accepted 2026-12-12** by the Founder and Initial Editor for v0.83 development.
+- [Decision and evidence](R27_GKX_HTML_1_Development_Decision_Record.md) · [Optional Layer 2 binding](../standard/annexes/GKX_HTML_Binding.md) · GKOS-HTML-001 and GKOS-HTML-002.
+
 ### R26 — Specification detail amendments
 
 - **Date:** 2026-10-07

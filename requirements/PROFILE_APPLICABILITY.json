@@ -1,17 +1,20 @@
 {
   "$schema": "../schemas/profile-applicability.schema.json",
-  "mapping_version": "1.1.0-development",
+  "mapping_version": "1.2.0-development",
   "status": "machine-readable mirror",
   "authority": "requirements/PROFILE_APPLICABILITY.md",
   "gkos_release": "GKOS-2026-09-22 v0.82",
   "qualification_boundary": "This mapping never declares fixture coverage complete or grants a profile claim.",
   "profiles": {
+    "GKX-HTML-1": { "inherits": [], "constraints": ["optional-binding", "R27-unpublished"] },
     "GKOS-Core": { "inherits": ["GCP-1", "GCP-2", "GCP-3", "GCP-4", "GCP-5"] },
     "GKOS-Advanced": { "inherits": ["GCP-1", "GCP-2", "GCP-3", "GCP-4", "GCP-5", "GCP-6", "GCP-7"] },
     "GCP-6-Context-Only-Extension": { "inherits": ["GKOS-Core", "GCP-6"], "constraints": ["read-only", "no-consequential-action"] },
     "Viewer-Projection-Profile": { "inherits": [] }
   },
   "requirements": {
+    "GKOS-HTML-001": { "profiles": ["GKX-HTML-1"], "condition": "Producer or consumer claims the HTML binding for the operation" },
+    "GKOS-HTML-002": { "profiles": ["GKX-HTML-1"], "condition": "Producer claims paired Markdown and HTML renderings of one revision" },
     "GKOS-CONFORMANCE-001": { "profiles": ["all-claims", "all-runs"] },
     "GKOS-CONFORMANCE-002": { "profiles": ["all-claims", "all-runs"] },
     "GKOS-CONFORMANCE-003": { "profiles": ["all-claims", "all-runs"] },
