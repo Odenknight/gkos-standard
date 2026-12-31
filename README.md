@@ -6,7 +6,9 @@ Drafted by Shaun "Oden" Marshall, with AI drafting assistance. Published under o
 
 > A developmental specification (public working draft) for making the path from evidence to consequential action inspectable, testable, and governable.
 
-**Evidence is not truth. Confidence is not authority. Capability is not authority.** Can a governed intelligence system measurably improve the quality of human and machine-assisted decisions while preserving independent judgment, legitimate discretion, and the ability to recognize and correct mistakes?
+**Evidence is not truth. Confidence is not authority. Capability is not authority.** 
+
+**Can a governed intelligence system measurably improve the quality of human and machine-assisted decisions while preserving independent judgment, legitimate discretion, and the ability to recognize and correct mistakes?**
 
 ![Evidence moves through preservation, structure, lineage, validation, review, context, and authorized use](illustrated/figures/fig4-knowledge-flow.png)
 
