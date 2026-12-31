@@ -2,6 +2,8 @@
 
 Proposed exercise · 25 December 2026 · GKOS v0.82.1 baseline
 
+[UC-10 and UC-11 proposals](UC-10-UC-11.md) explore mistaken objections, justified abstention and duties to act across 17 informative cases.
+
 ![Episode turning points alongside GKOS interventions, external controls and Observatory tests](crosswalk.png)
 
 The clearest opportunity to change the episode’s outcome is before M-5’s first unsanctioned action. Starfleet could have granted exercise authority that expired, kept it confined to exercise resources, and retained an independent way to suspend it. GKOS can specify the evidence and action-time checks for that arrangement. The deployed systems must make the checks binding and preserve a usable recovery path.
