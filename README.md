@@ -222,6 +222,14 @@ Browse the [crosswalk assessments](docs/crosswalk-assessments/README.md) for ill
 
 The R21 external-source and review-disposition registers preserve exact reviewed versions, access dates, limitations, corrections, and superseded claims so changing external frameworks do not silently rewrite the specification.
 
+### Who can stop an authorized mistake?
+
+In *The Ultimate Computer*, Kirk authorizes the connection to M-5. McCoy questions whether the remaining crew could take over if it failed. The [Daystrom case study and UC-09 assessment](docs/crosswalk-assessments/ultimate-computer/README.md#uc-09--the-architect-is-wrong) examines how a challenge could reopen review before execution and how an operator could verify recovery.
+
+[![Where GKOS could help before connection, during loss of control and at recovery. The operator must independently verify that the helm responds.](docs/crosswalk-assessments/ultimate-computer/uc-09-crosswalk.png)](docs/crosswalk-assessments/ultimate-computer/README.md)
+
+This fictional example illustrates the division of responsibility. GKOS can make a decision and its evidence reviewable. The deployment must enforce the stop and demonstrate that control has actually transferred.
+
 ## Adoption paths
 
 GKOS can be adopted incrementally, but named claims have exact boundaries.
