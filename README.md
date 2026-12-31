@@ -228,6 +228,8 @@ In *The Ultimate Computer*, Kirk authorizes the connection to M-5. McCoy questio
 
 [![Where GKOS could help before connection, during loss of control and at recovery. The operator must independently verify that the helm responds.](docs/crosswalk-assessments/ultimate-computer/uc-09-crosswalk.png)](docs/crosswalk-assessments/ultimate-computer/README.md)
 
+The [UC-10 and UC-11 cases](docs/crosswalk-assessments/ultimate-computer/UC-10-UC-11.md) ask when an objection is mistaken and when an authorized operator should refrain.
+
 This fictional example illustrates the division of responsibility. GKOS can make a decision and its evidence reviewable. The deployment must enforce the stop and demonstrate that control has actually transferred.
 
 ## Adoption paths

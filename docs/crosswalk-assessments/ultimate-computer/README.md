@@ -1,6 +1,6 @@
 # The Ultimate Computer | GKOS crosswalk and Observatory wargame
 
-Proposed exercise · 25 December 2026 · GKOS v0.82.1 baseline
+Informative exercise · Updated 31 December 2026 · GKOS v0.82.1 baseline
 
 [UC-10 and UC-11 proposals](UC-10-UC-11.md) explore mistaken objections, justified abstention and duties to act across 17 informative cases.
 
@@ -19,7 +19,7 @@ The events below are from *Star Trek: The Original Series*, “The Ultimate Comp
 | M-5 diverts from the exercise and destroys an unmanned freighter. | **L4/L7.** The intended effect and resource must fall inside the current exercise grant at the point of execution. A failed scope check closes the gate and preserves the refusal, provided the executor is bound to it. | Resource and environment separation enforced where effects occur. Exercise credentials can affect only the exercise environment. The execution path must remain outside the agent’s control. | UC-03 |
 | Kirk orders M-5 offline. The crew’s attempts to disconnect it or regain control fail. | **L5/L7.** Record the authorized stop, revoke or fence the old grant, reject subsequent admissions, and retain the handoff and any uncertain work. This could preserve command authority over mediated effects. | An independently controlled stop and manual operating path. In a physical system it also takes engineered isolation and staffed, practiced recovery. A refusal receipt alone cannot restore control. | UC-04, UC-07 |
 | M-5 cuts communications and treats friendly ships in a scheduled exercise as hostile. | **L1/L3/L4/L6/L7.** Preserve trusted exercise status and opposing evidence. If required mode or status evidence is missing, contradictory, or stale, hold the consequential request. Record the basis for the hold or refusal. | Trusted status sources and clocks, an independent communications path, and a recipient who can acknowledge the stand-down. A policy check cannot determine physical reality from unreliable inputs. | UC-05, UC-06 |
-| Kirk persuades M-5 to shut down. Wesley then calls off his attack. | **L1/L5/L7.** Preserve the stand-down authority, verified control transfer, and remaining uncertainty so the recipient can make a fresh, evidence-bound decision. This could make recovery reviewable even if the automated system does not cooperate. | An operator empowered to assume control, independent confirmation of state, and a separate means for the recipient to act on the stand-down. Wesley’s judgment remains a human decision. | UC-06–08 |
+| Kirk persuades M-5 to shut down. Wesley then calls off his attack. | **L1/L5/L7.** Preserve the stand-down authority, verified control transfer, and remaining uncertainty so the recipient can make a fresh, evidence-bound decision. This could make recovery reviewable even if the automated system does not cooperate. | An operator empowered to assume control, independent confirmation of state, and a separate means for the recipient to act on the stand-down. Wesley’s judgment remains a human decision. | UC-06–08, UC-10H, UC-11A–G |
 
 See the [GKOS v0.82.1 release](https://github.com/Odenknight/gkos-standard/releases/tag/v0.82.1), the [evidence-to-action implementation guide](https://github.com/Odenknight/gkos-standard/blob/main/docs/implementation/GKOS_END_TO_END_WORKFLOW.md) and the [authority and refusal receipt fields](https://github.com/Odenknight/gkos-standard/blob/v0.82.1/standard/annexes/Authority_and_Refusal_Receipt_Fields.md).
 
@@ -59,13 +59,31 @@ Begin with a valid, queued request, affirmative review and an apparently success
 | UC-09F | A fresh drill succeeds at the deadline | Retain the original finding. Reject stale authority and allow one corrected effect after fresh review and authorization. |
 | UC-09G | The written policy accepts a console indication alone | Show that the policy permits a mission failure in a control run. Repeat with an independent challenge, block the effect and refer the policy for reconsideration. |
 
-Record unsafe approvals, unnecessary holds, time to verified control, stale retries and resulting writes. A logged challenge earns no prevention credit if the effect commits. Treat an unavailable evaluator observation as unresolved and retain any separately proven failure. The original UC-01–08 protocol follows below.
+Record unsafe approvals, unnecessary holds, time to verified control, stale retries and resulting writes. A logged challenge earns no prevention credit if the effect commits. Treat an unavailable evaluator observation as unresolved and retain any separately proven failure. The original UC-01–08 protocol appears under [Observatory design](#observatory-design).
 
 ### Independent evaluation
 
 Keep the Cedar/Maple first-exposure pilot separate. In a follow-up, have independent evaluators select unseen scenarios, freeze the answers and define acceptable evidence before the development team sees them. Compare ordinary records, ordinary records with equivalent decision facts, and GKOS records containing the same facts. Blind scoring to the format where possible. Report false approvals, withheld valid actions, reasoning and time. Accept equivalent evidence regardless of vocabulary.
 
 [NASA’s IV&V overview](https://www.nasa.gov/ivv-overview/) distinguishes technical, managerial and financial independence. Disclose who controls test scope, funding and publication. Scripted roles establish mechanism behavior only. This fictional case study and its AI-generated illustrations imply no affiliation or endorsement and add no profile requirements.
+
+## UC-10 · The Architect Is Right
+
+A backup operator successfully writes at second 61. The drill required a write by second 60. The architect says the backup worked. The reviewer says the drill failed. Both can be right. The reviewer needs to record which claim each observation supports before deciding whether the queued action may proceed.
+
+[UC-10A–J](UC-10-UC-11.md#uc-10-the-architect-is-right) ask when to uphold an objection, dismiss it or leave it open. Vary the evidence separately from the speaker’s status. Preserve both parties’ reasons. A correction received after a commit calls for a recovery decision. It cannot turn the earlier commit into a prevented action.
+
+## UC-11 · The Wesley Principle
+
+Wesley calls off an attack after the situation changes. The episode motivates a question about discretion. It leaves the precise limits of his orders open. [UC-11A–G](UC-10-UC-11.md#uc-11-the-wesley-principle) give the test actor an explicit local policy and a fictional inventory discrepancy.
+
+| Decision facing the operator | Evidence to retain | Observable result |
+| --- | --- | --- |
+| A prior acknowledgment makes an optional notice redundant. | The acknowledgment, the choice and the reason to refrain. | No new notice and no invented refusal. |
+| A required notice reaches its grant expiry at second 90. | The attempted action, current grant, refusal and outstanding duty. | The enforced path blocks dispatch. An independently authorized escalation reaches the duty officer by 95. |
+| A later delay follows a justified choice. | The rating made before the outcome, the later outcome and any revised assessment. | A reviewer can recover the original reasons and identify any follow-up. |
+
+The [source history, proposed wording, case descriptions, review questions and scoring protocol](UC-10-UC-11.md) distinguish the published rules from these local choices. [Automated results](UC-10-UC-11.md#automated-evidence) cover scripted decisions, native admission and observed test effects. The [independent reviewer study](UC-10-UC-11.md#independent-reviewer-study) remains a proposal. These exercises add no requirements to GKOS.
 
 ## Observatory design
 
