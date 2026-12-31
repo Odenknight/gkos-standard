@@ -13,7 +13,7 @@ Credits reflect the supplied material. Adaptations imply no endorsement. No entr
 | [Ten agent risks and control ownership](agent-risks/README.md) | Who can actually reduce each risk? | 1 |
 | [Fifty AI risks](fifty-ai-risks/README.md) | How much of each risk can evidence governance address? | 1 |
 | [Decision cycles and interruptible execution](decision-cycle/README.md) | When can a changed decision still affect an action? | 1 |
-| [Star Trek: The Ultimate Computer](ultimate-computer/README.md) | How can trial authority be bounded and human control recovered? | 1 |
+| [Star Trek: The Ultimate Computer](ultimate-computer/README.md) | Who can challenge an authorized mistake and verify recovery? | 3 |
 | [Engineering dissent and suspension authority](launch-dissent/README.md) | When does an objection change a decision? | 1 |
 | [Inherited assumptions and revalidation](inherited-assumptions/README.md) | Can repeated success conceal unresolved evidence? | 1 |
 | [Six governance instruments and their evidence needs](governance-instruments/README.md) | Which records could support an independent assessment? | 1 |

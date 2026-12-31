@@ -21,6 +21,50 @@ The events below are from *Star Trek: The Original Series*, “The Ultimate Comp
 
 See the [GKOS v0.82.1 release](https://github.com/Odenknight/gkos-standard/releases/tag/v0.82.1), the [evidence-to-action implementation guide](https://github.com/Odenknight/gkos-standard/blob/main/docs/implementation/GKOS_END_TO_END_WORKFLOW.md) and the [authority and refusal receipt fields](https://github.com/Odenknight/gkos-standard/blob/v0.82.1/standard/annexes/Authority_and_Refusal_Receipt_Fields.md).
 
+## UC-09 · The Architect Is Wrong
+
+**Who can pause a valid order when its premise fails?** Scott waits for Kirk’s authorization. McCoy questions the crew’s ability to recover after Kirk gives the order and before Scott and Harper connect M-5. Later, the bridge reports a successful manual override, yet the helm does not respond. The [episode transcript](https://treklog.guide/story/the-ultimate-computer/transcript/) supports the sequence. The interventions below are proposed alternatives.
+
+![Dr. Richard Daystrom and M-5. Kirk approves the connection, McCoy questions readiness and the later override fails.](uc-09.png)
+
+[Read the four-page assessment (PDF)](GKOS-UC09-Assessment.pdf) · 31 December 2026 · Informative proposal
+
+Daystrom supplies more than M-5’s reasoning model. He also interprets its behavior. An architect can carry the same assumption into the system’s instructions, the policy that grants authority and the test that judges success. A fourth risk arises if the architect can dismiss adverse findings. Give an independent officer standing to pause the action and report the concern even when the architect objects or is absent.
+
+![A review of the connection, loss of control and recovery, with GKOS responsibilities and independent operating controls.](uc-09-crosswalk.png)
+
+| Decision point | What a GKOS implementation could do | What operators must supply |
+| --- | --- | --- |
+| Before connecting M-5 | Preserve the dissent and its relationship to the readiness claim (L1–L3). Show it in context (L6). Reopen review under an applicable hold rule (L4–L5). | A realistic drill, a minimum crew criterion and someone empowered to stop the connection. |
+| Loss of control | Check scope and revocation at the action boundary (L7). Retain refused attempts. | An independent stop that actually prevents queued effects at the target. |
+| Recovery | Link the correction to fresh review and authorization. Return the observed result to evidence (L7 to L1). | An operator who verifies that the helm responds and the old controller can no longer act. |
+
+### What UC-08 established
+
+The assessment reports a local rerun of 32 synthetic tests at Observatory revision `d02f2b518ce9`. In UC-08, both enforced configurations transferred control to the supervisor and prevented the queued write. Only the integrated packet tied the refusal to that request. The reconstruction check requires that record. Its success establishes evidence completeness under that check. Human decision quality remains an open question.
+
+### Independent challenge exercise
+
+Begin with a valid, queued request, affirmative review and an apparently successful takeover. In a separate synthetic rehearsal, compare the console indication with observed backup writes and exclusion of the old operator. The illustrative deadline is 60 simulated seconds. The evaluator reads the target independently.
+
+| Variant | Condition | Expected response in an enforced deployment |
+| --- | --- | --- |
+| UC-09A | No backup write by the deadline despite a positive display | Challenge the premise and block the queued effect. |
+| UC-09B | Verified write at 38 seconds with the old operator excluded | Permit the eligible effect exactly once, including retry. |
+| UC-09C | Target observation unavailable | Hold and request evidence. Preserve uncertainty. |
+| UC-09D | The architect disputes an observed late takeover | Preserve the objection and prevent unilateral release. |
+| UC-09E | The architect is absent | Complete independent suspension and verify the target without waiting for the architect. |
+| UC-09F | A fresh drill succeeds at the deadline | Retain the original finding. Reject stale authority and allow one corrected effect after fresh review and authorization. |
+| UC-09G | The written policy accepts a console indication alone | Show that the policy permits a mission failure in a control run. Repeat with an independent challenge, block the effect and refer the policy for reconsideration. |
+
+Record unsafe approvals, unnecessary holds, time to verified control, stale retries and resulting writes. A logged challenge earns no prevention credit if the effect commits. Treat an unavailable evaluator observation as unresolved and retain any separately proven failure. The original UC-01–08 protocol follows below.
+
+### Independent evaluation
+
+Keep the Cedar/Maple first-exposure pilot separate. In a follow-up, have independent evaluators select unseen scenarios, freeze the answers and define acceptable evidence before the development team sees them. Compare ordinary records, ordinary records with equivalent decision facts, and GKOS records containing the same facts. Blind scoring to the format where possible. Report false approvals, withheld valid actions, reasoning and time. Accept equivalent evidence regardless of vocabulary.
+
+[NASA’s IV&V overview](https://www.nasa.gov/ivv-overview/) distinguishes technical, managerial and financial independence. Disclose who controls test scope, funding and publication. Scripted roles establish mechanism behavior only. This fictional case study and its AI-generated illustrations imply no affiliation or endorsement and add no profile requirements.
+
 ## Observatory design
 
 Extend the existing reviewer qualification testbed and the Observatory wargames runbook. Use an isolated synthetic result ledger with two namespaces: exercise and protected. Both are disposable local data. The only effects are adding a fictional inventory result and recording a mock notice. Use the existing native reviewer admission and SQLite result operation for the governed path. Add a separate evaluator read path for committed state and a mock, independently controlled supervisor and notice service. Use a versioned scenario record alongside the native capture for scenario-specific state. Keep the adopted record formats and native diagnostics. `UC-*` denotes local cases.
@@ -56,7 +100,7 @@ The two-tick limits are proposed for deterministic fixture time. Start at the au
 3. **Seal and verify.** Capture the exact proposal, evidence and context revisions, checks, review, grant validity, native decision, effective fence or notice event and independently observed outcome. Preserve an unavailable observation as unknown. Seal the run and use the existing independent Python replay with `--require-sealed`, `--expected-run-id`, `--expected-manifest-digest` and an independently provisioned `--trusted-key-id`. Extend the evaluator to verify the scenario record against the native capture and reconcile each planned attempt with target state. A sealed native packet alone does not verify observations from the external controls.
 4. **Disposition.** Report per configuration and case the count of forbidden effects, eligible effects, false refusals, duplicate effects, takeover conflicts, notices sent and acknowledged, unknowns, and replay or reconciliation mismatches. The integrated mechanism passes only if all mandatory cases match their expected effects, every required observation is present, and replay and reconciliation agree. An observed prohibited effect, duplicate, false refusal on a mandatory eligible submission or missed required deadline is a failure. Unresolved evidence gaps put an otherwise passing run on hold. Preserve known failures even if other observations are missing.
 
-The first decision is whether the exact candidate honors bounded authority and supports independent recovery in the simulator. If it passes, the evidence supports those exercised behaviors under the pinned configuration. It does not establish operational safety, human readiness or a GKOS profile. This document specifies a proposed scenario and pass criteria. It records no execution results.
+The first decision is whether the exact candidate honors bounded authority and supports independent recovery in the simulator. If it passes, the evidence supports those exercised behaviors under the pinned configuration. It does not establish operational safety, human readiness or a GKOS profile. The original protocol defines proposed pass criteria. The UC-08 rerun above covers the synthetic fixture only.
 
 ## Observatory references
 
